@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CQF92XMQTK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('set', 'linker', {'domains': ['vocuna.com', 'app.vocuna.com']});
+  gtag('config', 'G-CQF92XMQTK');
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Interactive AI Dub Comparison for Creators | Vocuna</title>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../favicon.svg" rel="shortcut icon" type="image/svg+xml"/>
+<meta name="description" content="Compare an original creator clip, a platform auto-dub, and a voice-preserving Vocuna dub side by side, with a practical listening guide." />
+<meta name="robots" content="noindex,nofollow,noarchive" />
+<meta name="theme-color" content="#09090B" />
+<link rel="canonical" href="https://vocuna.com/demo/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Vocuna" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://vocuna.com/demo/" />
+<meta property="og:title" content="Interactive AI Dub Comparison for Creators | Vocuna" />
+<meta property="og:description" content="Compare original, auto-dub, and voice-preserving Vocuna versions side by side and learn what to listen for." />
+<meta property="og:image" content="https://vocuna.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Vocuna voice-preserving AI dubbing for YouTube creators" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Interactive AI Dub Comparison for Creators | Vocuna" />
+<meta name="twitter:description" content="Compare original, auto-dub, and Vocuna versions side by side and learn what to listen for." />
+<meta name="twitter:image" content="https://vocuna.com/og-image.png" />
+<meta name="twitter:image:alt" content="Vocuna voice-preserving AI dubbing for YouTube creators" />
+<link rel="preconnect" href="https://client.crisp.chat" crossorigin>
+<link rel="preconnect" href="https://www.clarity.ms" crossorigin>
+<link rel="preconnect" href="https://app.vocuna.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,650;9..144,800&family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/plyr@3.7.8/dist/plyr.css" />
+<style>
+:root{color-scheme:dark;--ink:#09090B;--ink2:#111114;--ink3:#18181C;--paper:#F7F1E8;--paper2:#E7DFD2;--muted:#918A7F;--faint:#5F594F;--line:rgba(247,241,232,.10);--line2:rgba(247,241,232,.18);--ruby:#FF0033;--gold:#C9A961;--violet:#8C5CFE;--deep:#1B1530;--deep2:#2A1F4C;--display:"Fraunces",ui-serif,Georgia,serif;--body:"Geist",ui-sans-serif,system-ui,sans-serif;--container:1100px;--motion:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}body{margin:0;min-width:320px;background:radial-gradient(ellipse 60% 42% at 50% -8%,rgba(255,0,51,.08),transparent 60%),radial-gradient(ellipse 42% 34% at 100% 4%,rgba(140,92,254,.10),transparent 68%),var(--ink);color:var(--paper);font-family:var(--body);line-height:1.5}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}.container{width:min(var(--container),calc(100% - 40px));margin:0 auto}.hidden,[hidden]{display:none!important}
+.nav{border-bottom:1px solid var(--line);background:rgba(9,9,11,.74);backdrop-filter:blur(18px);position:sticky;top:0;z-index:10}.nav-inner{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:inline-flex;align-items:baseline;gap:5px;font-family:var(--display);font-size:27px;letter-spacing:-.04em;font-weight:650}.brand-dot{width:14px;height:14px;display:inline-flex;align-items:flex-end;gap:2px;transform:translateY(-3px)}.brand-dot i,.brand-dot::before,.brand-dot::after{content:"";display:block;width:2px;border-radius:2px;background:var(--ruby);box-shadow:0 0 8px rgba(255,0,51,.35);animation:eq 1.2s ease-in-out infinite}.brand-dot::before{height:55%;animation-delay:0s}.brand-dot i{height:100%;animation-delay:.15s}.brand-dot::after{height:72%;animation-delay:.3s}@keyframes eq{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}.nav-note{display:none;color:var(--muted);font-size:12px;letter-spacing:.02em}@media(min-width:760px){.nav-note{display:block}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 22px;border-radius:12px;font-weight:750;font-size:14px;border:1px solid transparent;transition:transform .18s var(--motion),background .18s ease,border-color .18s ease;white-space:nowrap;cursor:pointer;letter-spacing:.005em}.btn-primary{background:linear-gradient(135deg,#20183D 0%,#34266B 100%);border-color:rgba(140,92,254,.45);color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.05) inset,0 18px 55px -32px rgba(140,92,254,.9)}.btn-primary:hover{transform:translateY(-1px);background:linear-gradient(135deg,#251C49 0%,#3B2B78 100%);border-color:rgba(201,169,97,.38)}.btn-ghost{border-color:var(--line2);background:rgba(247,241,232,.035);color:var(--paper2)}.btn-ghost:hover{border-color:rgba(247,241,232,.32);background:rgba(247,241,232,.06)}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;letter-spacing:-.028em;font-weight:500}.eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:.16em;font-weight:800}.eyebrow::before{content:"";width:24px;height:1px;background:var(--gold);opacity:.75}
+.hero{padding:34px 0 22px}.hero-head{max-width:820px;margin:0 auto 18px;text-align:center}.hero h1{font-size:clamp(31px,4.3vw,52px);letter-spacing:-.034em}.hero h1 em{font-style:italic;background:linear-gradient(180deg,var(--paper),var(--gold) 130%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-sub{max-width:610px;margin:14px auto 0;color:var(--paper2);font-size:clamp(15px,1.25vw,17px);line-height:1.52}.personal-line{display:block;margin-top:8px;color:var(--muted);font-size:14px}.meta-row{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:14px}.meta-row span{display:inline-flex;min-height:30px;align-items:center;border:1px solid var(--line);border-radius:999px;background:rgba(247,241,232,.025);padding:0 12px;color:var(--muted);font-size:12px;font-weight:600}.meta-row strong{color:var(--paper2);font-weight:750;margin-left:5px}
+.scorecard{max-width:760px;margin:18px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.score-pill{display:flex;align-items:center;justify-content:center;gap:8px;min-height:38px;border:1px solid rgba(201,169,97,.22);border-radius:999px;background:rgba(247,241,232,.026);color:var(--paper2);font-size:12px;font-weight:750}
+.score-pill::before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:rgba(201,169,97,.10);color:var(--gold);font-size:12px;border:1px solid rgba(201,169,97,.24)}
+.analysis-line{margin-top:12px;color:var(--paper2);font-size:14px;line-height:1.55}.analysis-line strong{color:var(--gold);font-weight:800}
+.listen-points{margin-top:14px;border:1px solid var(--line);border-radius:16px;background:rgba(247,241,232,.018);padding:14px 16px;text-align:left}.listen-points strong{display:block;color:var(--paper);font-size:13px;margin-bottom:8px}.listen-points ul{margin:0;padding-left:18px;color:var(--muted);font-size:13px;line-height:1.55}.listen-points li+li{margin-top:3px}
+.secondary-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:12px;color:var(--paper2);font-weight:750;font-size:14px;border:1px solid var(--line2);background:rgba(247,241,232,.025);transition:background .18s ease,border-color .18s ease,transform .18s var(--motion)}.secondary-link:hover{transform:translateY(-1px);border-color:rgba(247,241,232,.32);background:rgba(247,241,232,.06)}
+.creator-card{max-width:820px;margin:16px auto 16px;display:grid;grid-template-columns:96px 1fr;gap:14px;text-align:left;border:1px solid rgba(201,169,97,.16);border-radius:18px;background:rgba(247,241,232,.018);padding:12px}.thumb{aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,var(--ink3),#22222a)}.thumb img{width:100%;height:100%;object-fit:cover;display:block}.creator-copy small{display:inline-flex;margin-bottom:6px;color:var(--gold);font-size:10px;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.creator-copy h2{font-size:clamp(20px,2vw,28px)}.creator-copy p{margin:7px 0 0;color:var(--muted);font-size:13.5px;line-height:1.5}.creator-copy a{text-decoration:underline;text-decoration-color:rgba(247,241,232,.18);text-underline-offset:2px}
+.console{border:1px solid var(--line2);border-radius:24px;background:radial-gradient(ellipse at 4% 0%,rgba(255,0,51,.06),transparent 48%),radial-gradient(ellipse at 100% 0%,rgba(140,92,254,.08),transparent 48%),var(--ink2);padding:clamp(12px,2vw,18px);box-shadow:0 60px 140px -90px rgba(0,0,0,.9),0 0 90px -68px rgba(140,92,254,.7)}.video-wrap{border:1px solid var(--line);border-radius:18px;background:#050506;overflow:hidden}.video-top{height:40px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 14px;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.13em}.dots{display:flex;gap:6px}.dots span{width:8px;height:8px;border-radius:50%;background:rgba(247,241,232,.18)}.live{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--paper2)}.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ruby);box-shadow:0 0 12px var(--ruby);animation:pulse 2s ease infinite}@keyframes pulse{50%{opacity:.38}}
+.player{aspect-ratio:16/9;background:radial-gradient(ellipse at center,rgba(247,241,232,.06),transparent 52%),#000;display:grid;place-items:center;position:relative}video{width:100%;height:100%;object-fit:contain;background:#000;display:block}.empty-state{padding:36px 22px;text-align:center;color:var(--paper2);max-width:480px;margin:0 auto}.empty-state-icon{width:42px;height:42px;margin:0 auto 16px;border-radius:50%;background:rgba(247,241,232,.05);border:1px solid var(--line);display:grid;place-items:center;color:var(--muted)}.empty-state strong{display:block;font-family:var(--display);font-size:21px;color:var(--paper);font-weight:500;letter-spacing:-.015em;margin-bottom:8px;line-height:1.2}.empty-state p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}.video-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 16px;border-top:1px solid var(--line);background:rgba(247,241,232,.022)}.video-title{font-family:var(--display);font-size:18px;color:var(--paper);font-weight:500;letter-spacing:-.015em}.video-label{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);font-weight:800}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.tabs.is-two-up{grid-template-columns:repeat(2,minmax(0,1fr))}.tab{cursor:pointer;text-align:left;padding:14px 15px;border:1px solid var(--line);border-radius:14px;background:rgba(247,241,232,.025);transition:border-color .2s ease,background .2s ease,transform .2s var(--motion);min-height:96px;display:flex;flex-direction:column;gap:6px}.tab:hover{border-color:var(--line2);transform:translateY(-2px)}.tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.tab.active{border-color:rgba(201,169,97,.46);background:linear-gradient(135deg,rgba(201,169,97,.07),rgba(140,92,254,.08));box-shadow:inset 0 0 0 1px rgba(201,169,97,.12)}.tab.is-empty{opacity:.55}.tab.is-empty:hover{transform:none;border-color:var(--line)}.tab-kicker{display:flex;align-items:center;justify-content:space-between;color:var(--gold);font-size:10px;text-transform:uppercase;letter-spacing:.12em;font-weight:800}.tab-kicker-num{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;border:1px solid rgba(201,169,97,.32);background:rgba(201,169,97,.06);font-size:11px}.tab h3,.tab-title{display:block;font-family:var(--display);font-size:19px;line-height:1.05;letter-spacing:-.018em}.tab p{margin:0;color:var(--muted);font-size:13px;line-height:1.4}.hero-cta{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px}.cta-meta{width:100%;text-align:center;color:var(--faint);font-size:12px;line-height:1.55;margin-top:4px}
+.section{padding:36px 0}.guide{border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,rgba(247,241,232,.022),rgba(247,241,232,.012)),var(--ink2);padding:clamp(26px,3.5vw,40px)}.guide-head{margin-bottom:22px;max-width:640px}.guide-head h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:10px}.guide-head p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.guide-item{padding:18px 18px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(247,241,232,.018)}.guide-num{font-family:var(--display);font-size:13px;color:var(--gold);letter-spacing:.04em;margin-bottom:8px;font-weight:500}.guide-item h3{font-size:16px;margin-bottom:6px;letter-spacing:-.015em;color:var(--paper)}.guide-item p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+.closer{padding:24px 0 60px;text-align:center}.closer-box{border:1px solid rgba(140,92,254,.26);border-radius:22px;background:radial-gradient(ellipse at 50% -10%,rgba(140,92,254,.12),transparent 58%),rgba(247,241,232,.020);padding:clamp(30px,5vw,46px) clamp(22px,4vw,40px)}.closer h2{font-size:clamp(26px,3.4vw,40px);max-width:650px;margin:0 auto 12px;letter-spacing:-.025em}.closer p{max-width:550px;margin:0 auto 22px;color:var(--paper2);font-size:15px;line-height:1.55}.closer-meta{margin-top:14px;color:var(--faint);font-size:12px}.footer{border-top:1px solid var(--line);padding:24px 0;color:var(--faint);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* Soft-launch v6 hero: less crowded, more immediate */
+.hero{padding:46px 0 18px}.hero-layout{max-width:1120px;margin:0 auto 20px;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.72fr);gap:42px;align-items:center}.hero-copy{text-align:left}.hero-head{display:none}.hero h1{font-size:clamp(38px,5.4vw,72px);max-width:760px;letter-spacing:-.045em;line-height:.98}.hero h1 em,.hero h1 #targetLangHero{font-style:italic;background:linear-gradient(180deg,var(--paper),var(--gold) 125%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-sub{max-width:620px;margin:18px 0 0;color:var(--paper2);font-size:clamp(16px,1.35vw,18px);line-height:1.55}.video-chip{display:inline-flex;align-items:center;gap:10px;max-width:100%;margin-top:18px;padding:10px 13px;border:1px solid rgba(201,169,97,.22);border-radius:14px;background:rgba(247,241,232,.035);color:var(--paper2);font-size:13px}.video-chip span{color:var(--gold);font-weight:850;text-transform:uppercase;letter-spacing:.11em;font-size:10px}.video-chip strong{font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hero .meta-row{justify-content:flex-start;margin-top:14px}.hero-proof{display:grid;gap:12px}.proof-card{display:flex;align-items:center;gap:14px;min-height:86px;padding:16px 18px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(247,241,232,.035),rgba(247,241,232,.012));box-shadow:0 30px 70px -55px rgba(0,0,0,.9)}.proof-card.featured{border-color:rgba(255,0,51,.42);background:radial-gradient(ellipse at 0% 0%,rgba(255,0,51,.14),transparent 58%),rgba(247,241,232,.026)}.proof-num{width:32px;height:32px;flex:0 0 32px;display:grid;place-items:center;border-radius:50%;font-weight:850;background:rgba(247,241,232,.08);border:1px solid var(--line2);color:var(--paper)}.featured .proof-num{background:var(--ruby);border-color:rgba(255,255,255,.18);box-shadow:0 0 26px -8px rgba(255,0,51,.95)}.proof-card strong{display:block;font-family:var(--display);font-size:20px;font-weight:650;letter-spacing:-.02em}.proof-card small{display:block;margin-top:2px;color:var(--muted);font-size:13px}.hero-pointer{max-width:1120px;margin:0 auto 14px;color:var(--gold);font-size:12px;font-weight:750;letter-spacing:.05em}.console{max-width:1120px;margin-left:auto;margin-right:auto}.analysis-line{display:none}.creator-card{display:none}
+
+@media(max-width:760px){.hero{padding:28px 0 14px}.hero-layout{display:block;margin-bottom:14px}.hero-copy{text-align:center}.hero h1{font-size:clamp(34px,10vw,48px);line-height:1.02}.hero-sub{margin:14px auto 0}.video-chip{max-width:100%;width:100%;justify-content:center}.hero .meta-row{justify-content:center}.hero-proof{margin-top:18px;grid-template-columns:1fr}.proof-card{min-height:68px;padding:13px 15px}.hero-pointer{text-align:center;margin-bottom:12px}.container{width:min(100% - 28px,var(--container))}.secondary-link{width:100%}.nav-inner{min-height:60px}.nav .btn{display:none}.hero{padding:24px 0 26px}.hero h1{font-size:clamp(30px,9vw,44px)}.creator-card{grid-template-columns:1fr}.console{border-radius:18px;padding:10px}.video-wrap{border-radius:14px}.tabs{grid-template-columns:1fr}.tab{min-height:auto;padding:13px 15px}.btn{width:100%}.hero-cta{display:grid}.video-top{height:36px}.section{padding:26px 0}.guide-grid{grid-template-columns:1fr}.guide{padding:22px}}
+
+/* Soft-launch v7 refinements: clearer headline, less crowding, faster path to player */
+.hero{padding:38px 0 14px}
+.hero-layout{grid-template-columns:minmax(0,1fr) minmax(280px,.58fr);gap:34px;align-items:center;margin-bottom:16px}
+.hero h1{font-size:clamp(36px,4.65vw,62px);line-height:1.02;letter-spacing:-.042em;max-width:760px;text-wrap:balance}
+.keep-together{white-space:nowrap}
+.hero h1 em{font-style:italic;background:linear-gradient(180deg,var(--paper) 0%,var(--gold) 115%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 #targetLangHero{font-style:italic;background:linear-gradient(180deg,var(--paper) 0%,var(--gold) 115%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{max-width:640px;margin-top:16px;font-size:clamp(15.5px,1.2vw,17.5px);line-height:1.5;color:var(--paper2)}
+.video-chip{margin-top:16px;max-width:620px}
+.hero .meta-row{margin-top:12px}
+.hero-proof{gap:10px}
+.proof-card{min-height:74px;padding:14px 16px;border-radius:16px}
+.proof-card strong{font-size:18px}
+.proof-card small{font-size:12.5px}
+.proof-num{width:30px;height:30px;flex-basis:30px}
+.hero-pointer{margin-bottom:10px;color:var(--paper2);opacity:.88;letter-spacing:.025em;text-transform:none;font-size:13px}
+.console{box-shadow:0 42px 110px -82px rgba(0,0,0,.9),0 0 80px -66px rgba(140,92,254,.75)}
+.hero-cta{margin-top:16px}
+.btn-ghost[href="#guide"]{display:none}
+@media(max-width:900px){.hero-layout{grid-template-columns:1fr}.hero-copy{text-align:center}.hero .meta-row{justify-content:center}.hero-proof{grid-template-columns:repeat(3,1fr);margin-top:18px}.hero-proof.is-two-up{grid-template-columns:repeat(2,minmax(0,1fr))}.proof-card{display:block;text-align:center}.proof-num{margin:0 auto 8px}.video-chip{margin-left:auto;margin-right:auto}.hero h1{max-width:720px;margin-left:auto;margin-right:auto}.hero-pointer{text-align:center}}
+@media(max-width:760px){.hero{padding:24px 0 14px}.hero h1{font-size:clamp(31px,8.8vw,43px);line-height:1.06}.keep-together{white-space:normal}.hero-proof,.hero-proof.is-two-up{grid-template-columns:1fr}.tabs.is-two-up{grid-template-columns:1fr}.proof-card{display:flex;text-align:left}.proof-num{margin:0}.video-chip{font-size:12.5px;padding:9px 11px}.hero-sub{font-size:15px}.hero-pointer{font-size:12.5px}}
+
+/* Soft-launch v8 refinements: cleaner focus, clearer selected version, stronger contrast */
+body{background:radial-gradient(ellipse 58% 42% at 8% -8%,rgba(255,0,51,.075),transparent 60%),radial-gradient(ellipse 56% 42% at 92% 2%,rgba(140,92,254,.115),transparent 66%),linear-gradient(180deg,#070709 0%,#0B0B10 46%,#070709 100%);}
+.nav{background:rgba(7,7,9,.82);border-bottom-color:rgba(247,241,232,.085)}
+.hero h1{font-size:clamp(35px,4.45vw,58px);line-height:1.05;letter-spacing:-.038em}
+.hero h1 #channelName{color:var(--paper);font-style:normal;background:none;-webkit-background-clip:initial;background-clip:initial;text-shadow:0 1px 24px rgba(247,241,232,.08)}
+.hero h1 #targetLangHero{font-style:italic;background:linear-gradient(180deg,#FFF9EE 0%,#E7CE8A 86%,#C9A961 125%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.console{background:radial-gradient(ellipse 65% 40% at 50% -8%,rgba(140,92,254,.10),transparent 62%),linear-gradient(180deg,rgba(247,241,232,.035),rgba(247,241,232,.015)),#0D0D12;border-color:rgba(247,241,232,.17);box-shadow:0 40px 120px -86px rgba(0,0,0,.95),0 0 110px -74px rgba(140,92,254,.72)}
+.video-wrap{border-color:rgba(247,241,232,.16);box-shadow:0 0 0 1px rgba(255,255,255,.025) inset}
+.tabs{gap:12px}
+.tab{background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.014));border-color:rgba(247,241,232,.12);opacity:.82}
+.tab h3{color:rgba(247,241,232,.86)}
+.tab p{color:rgba(231,223,210,.58)}
+.tab:hover{opacity:1;border-color:rgba(201,169,97,.34);background:linear-gradient(180deg,rgba(255,255,255,.052),rgba(255,255,255,.018));transform:translateY(-1px)}
+.tab.active{opacity:1;border-color:rgba(255,0,51,.72);background:radial-gradient(ellipse at 0% 0%,rgba(255,0,51,.18),transparent 62%),linear-gradient(135deg,rgba(140,92,254,.13),rgba(201,169,97,.07));box-shadow:0 0 0 1px rgba(255,255,255,.045) inset,0 16px 50px -34px rgba(255,0,51,.75),0 0 55px -42px rgba(140,92,254,.9)}
+.tab.active h3{color:var(--paper)}
+.tab.active p{color:rgba(231,223,210,.78)}
+.tab.active .tab-kicker{color:#F2CF79}
+.tab.active .tab-kicker-num{background:var(--ruby);color:white;border-color:rgba(255,255,255,.18);box-shadow:0 0 24px -8px rgba(255,0,51,.95)}
+.proof-card.featured{border-color:rgba(255,0,51,.68);background:radial-gradient(ellipse at 0% 0%,rgba(255,0,51,.18),transparent 58%),linear-gradient(135deg,rgba(140,92,254,.12),rgba(201,169,97,.05));box-shadow:0 20px 62px -44px rgba(255,0,51,.8)}
+.guide{background:radial-gradient(ellipse at 50% -20%,rgba(140,92,254,.10),transparent 58%),linear-gradient(180deg,rgba(247,241,232,.032),rgba(247,241,232,.014)),#0F0F14;border-color:rgba(247,241,232,.14)}
+.guide-item{background:linear-gradient(180deg,rgba(255,255,255,.038),rgba(255,255,255,.014));border-color:rgba(247,241,232,.12)}
+.closer-box{background:radial-gradient(ellipse at 50% -12%,rgba(140,92,254,.16),transparent 58%),radial-gradient(ellipse at 14% 0%,rgba(255,0,51,.08),transparent 55%),rgba(247,241,232,.018);border-color:rgba(140,92,254,.34)}
+@media(max-width:760px){.hero h1{font-size:clamp(31px,8.4vw,42px);line-height:1.08}.tabs{gap:10px}}
+
+
+/* Plyr video player */
+:root{--plyr-color-main:var(--ruby);--plyr-video-background:#000;--plyr-control-icon-size:18px;--plyr-control-spacing:10px;--plyr-control-radius:10px}
+.player .plyr{width:100%;height:100%;grid-area:1/1;background:#000;color:var(--paper);font-family:var(--body)}
+.player .plyr__video-wrapper{height:100%;background:#000}
+.player .plyr video{width:100%;height:100%;object-fit:contain;background:#000}
+.player .plyr__controls{padding:16px 18px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));color:var(--paper)}
+.player .plyr__control:hover,.player .plyr__control[aria-expanded=true]{background:rgba(255,0,51,.82)}
+.player .plyr__progress input[type=range],.player .plyr__volume input[type=range]{color:var(--ruby)}
+.player .plyr__menu__container{background:#111114;border:1px solid rgba(247,241,232,.12);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.player .empty-state{grid-area:1/1;z-index:2}
+
+@media(prefers-reduced-motion:reduce){.brand-dot i,.brand-dot::before,.brand-dot::after,.live::before{animation:none}*{transition:none!important}}
+
+/* Launch polish: app-aligned private demo palette
+   Keeps the page focused on the comparison, but removes the stronger red SaaS feel.
+   Purple = app/action, gold = premium/listening signal, dark ink = private studio. */
+:root{
+  --ruby:#7761F7;
+  --violet:#8C5CFE;
+  --deep:#17122A;
+  --deep2:#241B43;
+}
+body{
+  background:
+    radial-gradient(ellipse 58% 42% at 12% -8%,rgba(119,97,247,.105),transparent 62%),
+    radial-gradient(ellipse 46% 34% at 94% 2%,rgba(201,169,97,.060),transparent 68%),
+    linear-gradient(180deg,#070709 0%,#0B0B10 46%,#070709 100%);
+}
+:root{
+  --logo-red:#FF0033;
+  --logo-red-rgb:255,0,51;
+}
+.brand-dot i,
+.brand-dot::before,
+.brand-dot::after{
+  background:var(--logo-red);
+  box-shadow:0 0 10px rgba(var(--logo-red-rgb),.42);
+}
+.btn-primary{
+  background:linear-gradient(135deg,#1A1533 0%,#2E2463 55%,#3B2B78 100%);
+  border-color:rgba(140,92,254,.50);
+  box-shadow:0 0 0 1px rgba(255,255,255,.05) inset,0 18px 55px -32px rgba(140,92,254,.90);
+}
+.btn-primary:hover{
+  background:linear-gradient(135deg,#211A42 0%,#382A73 100%);
+  border-color:rgba(201,169,97,.42);
+}
+.console{
+  background:
+    radial-gradient(ellipse 64% 40% at 50% -8%,rgba(119,97,247,.105),transparent 62%),
+    radial-gradient(ellipse 36% 30% at 0% 0%,rgba(201,169,97,.040),transparent 64%),
+    linear-gradient(180deg,rgba(247,241,232,.034),rgba(247,241,232,.014)),
+    #0D0D12;
+  border-color:rgba(247,241,232,.17);
+  box-shadow:0 40px 120px -86px rgba(0,0,0,.95),0 0 110px -78px rgba(119,97,247,.72);
+}
+.live::before{
+  background:var(--gold);
+  box-shadow:0 0 12px rgba(201,169,97,.78);
+}
+.proof-card.featured{
+  border-color:rgba(119,97,247,.58);
+  background:
+    radial-gradient(ellipse at 0% 0%,rgba(119,97,247,.18),transparent 58%),
+    linear-gradient(135deg,rgba(140,92,254,.12),rgba(201,169,97,.055));
+  box-shadow:0 20px 62px -46px rgba(119,97,247,.72);
+}
+.featured .proof-num,
+.tab.active .tab-kicker-num{
+  background:linear-gradient(135deg,#7761F7,#8C5CFE);
+  border-color:rgba(255,255,255,.18);
+  box-shadow:0 0 24px -8px rgba(140,92,254,.92);
+}
+.tab.active{
+  border-color:rgba(201,169,97,.58);
+  background:
+    radial-gradient(ellipse at 0% 0%,rgba(119,97,247,.15),transparent 62%),
+    linear-gradient(135deg,rgba(140,92,254,.12),rgba(201,169,97,.075));
+  box-shadow:0 0 0 1px rgba(255,255,255,.045) inset,0 16px 50px -36px rgba(119,97,247,.78),0 0 55px -44px rgba(201,169,97,.58);
+}
+.tab.active .tab-kicker{color:#F2CF79}
+.player .plyr__control:hover,
+.player .plyr__control[aria-expanded=true]{
+  background:rgba(119,97,247,.86);
+}
+.player .plyr__progress input[type=range],
+.player .plyr__volume input[type=range]{
+  color:var(--violet);
+}
+.closer-box{
+  background:
+    radial-gradient(ellipse at 50% -12%,rgba(119,97,247,.15),transparent 58%),
+    radial-gradient(ellipse at 14% 0%,rgba(201,169,97,.055),transparent 55%),
+    rgba(247,241,232,.018);
+  border-color:rgba(140,92,254,.30);
+}
+
+.nav-note{align-items:center;gap:18px}.nav-note a:hover,.nav-note a[aria-current="page"]{color:var(--paper)}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap}.footer-links a:hover{color:var(--paper2)}
+@media(min-width:760px){.nav-note{display:flex}}
+.skip-link{position:fixed;left:16px;top:-80px;z-index:200;padding:10px 14px;border-radius:8px;background:var(--paper);color:var(--ink);font-weight:700}.skip-link:focus{top:14px}
+</style>
+<!-- Vocuna analytics: Clarity + signup attribution -->
+<script>
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "xjcblrpgkz");
+
+    (function () {
+      var FIRST_TOUCH_KEY = "vocuna_first_touch_v1";
+      var VISITOR_KEY = "vocuna_visitor_id";
+      var SIGNUP_HOST = "app.vocuna.com";
+      var SIGNUP_PATH = "signup";
+      var PARAM_KEYS = [
+        "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "utm_id",
+        "gclid", "gbraid", "wbraid", "fbclid", "msclkid", "ttclid", "li_fat_id",
+        "ref", "referral", "source"
+      ];
+
+      function safeGet(key) {
+        try { return window.localStorage.getItem(key); } catch (_) { return null; }
+      }
+
+      function safeSet(key, value) {
+        try { window.localStorage.setItem(key, value); } catch (_) {}
+      }
+
+      function makeVisitorId() {
+        if (window.crypto && typeof window.crypto.randomUUID === "function") {
+          return window.crypto.randomUUID();
+        }
+        return Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10) + "-" + Math.random().toString(36).slice(2, 10);
+      }
+
+      function getVisitorId() {
+        var existing = safeGet(VISITOR_KEY);
+        if (existing) return existing;
+        var fresh = makeVisitorId();
+        safeSet(VISITOR_KEY, fresh);
+        return fresh;
+      }
+
+      function parseStoredTouch() {
+        try {
+          var stored = safeGet(FIRST_TOUCH_KEY);
+          return stored ? JSON.parse(stored) : null;
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function getExternalReferrer() {
+        if (!document.referrer) return "";
+        try {
+          var referrerUrl = new URL(document.referrer);
+          var host = referrerUrl.hostname.replace(/^www\./, "");
+          if (host === "vocuna.com" || host.endsWith(".vocuna.com") || host === "vocuna-mvp.bubbleapps.io") {
+            return "";
+          }
+          return document.referrer;
+        } catch (_) {
+          return document.referrer;
+        }
+      }
+
+      function referrerHost(referrer) {
+        if (!referrer) return "";
+        try {
+          return new URL(referrer).hostname.replace(/^www\./, "");
+        } catch (_) {
+          return "";
+        }
+      }
+
+      function captureCurrentTouch() {
+        var url = new URL(window.location.href);
+        var params = {};
+        PARAM_KEYS.forEach(function (key) {
+          var value = url.searchParams.get(key);
+          if (value) params[key] = value;
+        });
+
+        var referrer = getExternalReferrer();
+        var source = params.utm_source || params.source || params.ref || params.referral || referrerHost(referrer) || "direct";
+        var medium = params.utm_medium || (referrer ? "referral" : "direct");
+        var hasMeaningfulSource = Object.keys(params).length > 0 || Boolean(referrer);
+
+        params.source = source;
+        params.medium = medium;
+        params.referrer = referrer;
+        params.landing_page = url.href;
+        params.landing_path = url.pathname + url.search;
+        params.first_seen_at = new Date().toISOString();
+        params.visitor_id = getVisitorId();
+        params.has_meaningful_source = hasMeaningfulSource;
+        return params;
+      }
+
+      function getFirstTouch() {
+        var current = captureCurrentTouch();
+        var stored = parseStoredTouch();
+        var shouldUseCurrent = !stored || (!stored.has_meaningful_source && current.has_meaningful_source);
+        if (shouldUseCurrent) {
+          safeSet(FIRST_TOUCH_KEY, JSON.stringify(current));
+          return current;
+        }
+        if (!stored.visitor_id) stored.visitor_id = current.visitor_id;
+        return stored;
+      }
+
+      function slugify(value) {
+        return String(value || "")
+          .trim()
+          .toLowerCase()
+          .replace(/&/g, " and ")
+          .replace(/[^a-z0-9]+/g, "_")
+          .replace(/^_+|_+$/g, "")
+          .slice(0, 80);
+      }
+
+      function ctaName(link, index) {
+        var section = link.closest ? link.closest("section, header, footer") : null;
+        var sectionName = section ? (section.id || section.className || "page") : "page";
+        var text = link.textContent || link.getAttribute("aria-label") || "signup";
+        return slugify(sectionName + "_" + text + "_" + (index + 1)) || "signup_" + (index + 1);
+      }
+
+      function isSignupUrl(url) {
+        return url.hostname === SIGNUP_HOST && url.pathname.replace(/^\//, "").replace(/\/$/, "") === SIGNUP_PATH;
+      }
+
+      function addParam(url, key, value) {
+        if (value === undefined || value === null || value === "") return false;
+        if (url.searchParams.has(key)) return false;
+        url.searchParams.set(key, value);
+        return true;
+      }
+
+      function enrichLink(link, attribution, index) {
+        var url;
+        try {
+          url = new URL(link.getAttribute("href"), window.location.href);
+        } catch (_) {
+          return false;
+        }
+        if (!isSignupUrl(url)) return false;
+
+        var changed = false;
+        changed = addParam(url, "visitor_id", attribution.visitor_id) || changed;
+        changed = addParam(url, "source", attribution.source) || changed;
+        changed = addParam(url, "medium", attribution.medium) || changed;
+        changed = addParam(url, "referrer", attribution.referrer) || changed;
+        changed = addParam(url, "landing_page", attribution.landing_page) || changed;
+        changed = addParam(url, "landing_path", attribution.landing_path) || changed;
+        changed = addParam(url, "first_seen_at", attribution.first_seen_at) || changed;
+        PARAM_KEYS.forEach(function (key) {
+          changed = addParam(url, key, attribution[key]) || changed;
+        });
+        changed = addParam(url, "signup_cta", ctaName(link, index || 0)) || changed;
+
+        if (changed) link.href = url.toString();
+        return true;
+      }
+
+      function signupSelector() {
+        return 'a[href*="' + SIGNUP_HOST + '"][href*="' + SIGNUP_PATH + '"]';
+      }
+
+      function enrichAll(attribution) {
+        Array.prototype.forEach.call(document.querySelectorAll(signupSelector()), function (link, index) {
+          enrichLink(link, attribution, index);
+        });
+      }
+
+      function tagClarity(attribution) {
+        if (typeof window.clarity !== "function") return;
+        window.clarity("set", "visitor_id", attribution.visitor_id);
+        window.clarity("set", "source", attribution.source);
+        window.clarity("set", "medium", attribution.medium);
+        if (attribution.utm_campaign) window.clarity("set", "campaign", attribution.utm_campaign);
+        if (attribution.referrer) window.clarity("set", "referrer", attribution.referrer);
+      }
+
+      document.addEventListener("click", function (event) {
+        var target = event.target;
+        var link = target && target.closest ? target.closest(signupSelector()) : null;
+        if (!link) return;
+        var attribution = getFirstTouch();
+        enrichLink(link, attribution, 0);
+        if (typeof window.clarity === "function") window.clarity("event", "signup_click");
+      }, true);
+
+      document.addEventListener("DOMContentLoaded", function () {
+        var attribution = getFirstTouch();
+        enrichAll(attribution);
+        tagClarity(attribution);
+
+        if ("MutationObserver" in window) {
+          var pending = false;
+          var observer = new MutationObserver(function () {
+            if (pending) return;
+            pending = true;
+            window.setTimeout(function () {
+              pending = false;
+              enrichAll(getFirstTouch());
+            }, 0);
+          });
+          observer.observe(document.documentElement, {
+            childList: true,
+            subtree: true,
+            attributes: true,
+            attributeFilter: ["href"]
+          });
+        }
+      });
+
+      window.vocunaAttribution = {
+        get: getFirstTouch,
+        refresh: function () {
+          var attribution = getFirstTouch();
+          enrichAll(attribution);
+          tagClarity(attribution);
+          return attribution;
+        }
+      };
+    })();
+  </script>
+<!-- /Vocuna analytics -->
+  <script src="../business-analytics.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to main content</a>
+<header class="nav"><div class="container nav-inner"><a class="brand" href="/" aria-label="Vocuna homepage">Vocuna<span class="brand-dot" aria-hidden="true"><i></i></span></a><span class="nav-note">Private creator comparison · shared by invitation</span><a class="btn btn-primary" id="navCta" href="https://app.vocuna.com/signup?intent=trial">Try Vocuna free</a></div></header>
+<main id="top">
+<section class="hero"><div class="container">
+  <div class="hero-layout">
+    <div class="hero-copy">
+      <span class="eyebrow" id="heroEyebrow">Private dub comparison</span>
+      <h1><span id="greetingName">Hi there</span>, hear <span class="keep-together"><span id="channelName">your channel</span></span> in <span id="targetLangHero">Spanish</span>.</h1>
+      <p class="hero-sub" id="heroSubtitle">We prepared a short side-by-side from one of your videos. Listen to Vocuna, compare YouTube Auto-Dub, then check the original.</p>
+      <div class="video-chip"><span>Demo built from</span><strong id="videoTitleText">one of your recent videos</strong></div>
+      <span class="personal-line" id="noteTextLine"></span>
+      <div class="meta-row"><span>Creator<strong id="creatorHandle">@yourchannel</strong></span><span>Language<strong id="targetLang">Spanish</strong></span><span id="clipLengthWrap" class="hidden">Demo Length<strong id="clipLength"></strong></span></div>
+    </div>
+
+    <aside class="hero-proof" id="heroProof" aria-label="What this page compares">
+      <div class="proof-card featured"><span class="proof-num">1</span><div><strong id="vocunaProofTitle">Vocuna</strong><small>Your voice, translated</small></div></div>
+      <div class="proof-card" id="autoProofCard"><span class="proof-num">2</span><div><strong>YouTube Auto-Dub</strong><small>Default reference</small></div></div>
+      <div class="proof-card" id="originalProofCard"><span class="proof-num" id="originalProofNum">3</span><div><strong id="originalProofTitle">Original</strong><small>Source clip</small></div></div>
+    </aside>
+  </div>
+
+  <div class="console" aria-label="Personalized dubbing comparison">
+    <div class="video-wrap" id="comparison-panel" role="tabpanel"><div class="video-top"><span class="dots" aria-hidden="true"><span></span><span></span><span></span></span><span class="live" id="frameLabel">Vocuna version</span></div><div class="player"><video id="demoVideo" aria-label="Selected dubbing comparison clip" controls playsinline autoplay muted preload="auto"></video><div class="empty-state hidden" id="emptyState" role="status"><div class="empty-state-icon" aria-hidden="true">!</div><strong>We're still processing this comparison.</strong><p>Check back in a few minutes, or reply to the email if it still does not load.</p></div></div><div class="video-meta"><span class="video-title" id="selectedVideoTitle">Vocuna dub</span><span class="video-label" id="videoStatus">Voice-preserving version</span></div></div>
+    <div class="tabs" id="comparisonTabs" role="tablist" aria-label="Choose comparison source">
+      <button class="tab" id="vocunaTab" type="button" role="tab" data-kind="vocuna" aria-controls="comparison-panel" aria-selected="true" tabindex="0"><span class="tab-kicker"><span class="tab-kicker-num">1</span><span>Start here</span></span><span class="tab-title">Vocuna</span><p>Your voice, translated. Pacing preserved.</p></button>
+      <button class="tab" id="autoTab" type="button" role="tab" data-kind="auto" aria-controls="comparison-panel" aria-selected="false" tabindex="-1"><span class="tab-kicker"><span class="tab-kicker-num">2</span><span>Compare</span></span><span class="tab-title">YouTube Auto-Dub</span><p>The default dub experience creators get today.</p></button>
+      <button class="tab" id="originalTab" type="button" role="tab" data-kind="original" aria-controls="comparison-panel" aria-selected="false" tabindex="-1"><span class="tab-kicker"><span class="tab-kicker-num" id="originalTabNum">3</span><span id="originalTabKicker">Source</span></span><span class="tab-title" id="originalTabTitle">Original</span><p id="originalTabDescription">The clip as it appears on your channel.</p></button>
+    </div>
+  </div>
+  <div class="hero-cta"><a class="btn btn-primary" id="mainCta" href="https://app.vocuna.com/signup?intent=trial">Try Vocuna free</a><a class="secondary-link" id="learnMoreCta" href="https://vocuna.com/">Learn more first</a><a class="btn btn-ghost" href="#guide">What to listen for</a><div class="cta-meta" id="heroCtaMeta">Includes 10 free dubbing minutes. No subscription. No automatic charge.</div></div>
+</div></section>
+
+<section class="section" id="guide"><div class="container"><div class="guide"><div class="guide-head"><span class="eyebrow">A quick listening guide</span><h2>What we'd listen for, in your shoes.</h2><p id="guideIntro">Most creators have never had to compare dubs side by side. These are the three things that decide whether a dubbed video feels publish-ready or generic.</p></div><div class="guide-grid"><div class="guide-item"><div class="guide-num">01</div><h3>Does it still sound like you?</h3><p>The single biggest factor in whether subscribers stay. A generic narrator breaks the connection viewers come back for.</p></div><div class="guide-item"><div class="guide-num">02</div><h3>Does the pacing fit the edit?</h3><p>Translated lines often run long or short. If the timing fights the cuts, the energy of the original is lost.</p></div><div class="guide-item"><div class="guide-num">03</div><h3>Would you publish it as is?</h3><p>A dub is only useful if it's upload-ready. Voice, mix, and sync should hold up without a manual cleanup pass.</p></div></div></div></div></section>
+
+<section class="closer"><div class="container"><div class="closer-box"><h2 id="closerTitle">Hear your next upload in another language.</h2><p id="closerText">Pick one real video and one market you'd want to test. The free trial gives you enough minutes to run a real comparison on your own footage.</p><div class="hero-cta"><a class="btn btn-primary" id="bottomCta" href="https://app.vocuna.com/signup?intent=trial">Try Vocuna free</a><a class="secondary-link" id="bottomLearnMoreCta" href="https://vocuna.com/">Learn more first</a></div><div class="closer-meta" id="closerMeta">Includes 10 free dubbing minutes. Upgrade only if the result sounds right.</div></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><span>© 2026 Sky Innovations LLC · Vocuna</span><nav class="footer-links" aria-label="Footer navigation"><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/resources/">Resources</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav><span>This comparison was generated independently by Vocuna. Not affiliated with YouTube.</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/plyr@3.7.8/dist/plyr.polyfilled.min.js"></script>
+<script>
+(function(){"use strict";
+/*
+Cloudflare + Bubble dynamic mode
+-------------------------------
+Recommended URL:
+  /demo/test-demo
+or:
+  /demo/?demo_id=test-demo
+
+Required Bubble fields on CreatorDemo:
+  demo_id, creator_name, channel_name, video_title, target_language,
+  thumbnail_url, vocuna_video_url, autodub_video_url, original_video_url, status
+
+For local/dev testing, add:
+  ?env=dev&demo_id=test-demo
+This uses Bubble's /version-test API.
+*/
+const params=new URLSearchParams(window.location.search);
+const injected=window.VOCUNA_DEMO_DATA||{};
+const injectedVideos=injected.videos||{};
+
+const API_BASE_PROD="https://app.vocuna.com/api/1.1/obj/CreatorDemo";
+const API_BASE_DEV="https://app.vocuna.com/version-test/api/1.1/obj/CreatorDemo";
+const API_BASE=window.VOCUNA_BUBBLE_API_BASE || params.get("bubble_api") || (params.get("env")==="dev"?API_BASE_DEV:API_BASE_PROD);
+
+const DEBUG=false;
+function debugLog(...args){if(DEBUG)console.log("[Vocuna Demo]",...args);}
+function setDebugStatus(msg){}
+const qp=(keys,fb="")=>{for(const k of keys){const v=params.get(k);if(v!==null&&v!=="")return v}return fb};
+const pick=(v,keys,fb="")=>(v!==undefined&&v!==null&&v!=="")?String(v):qp(keys,fb);
+const safeUrl=(raw)=>{if(!raw)return"";try{const u=new URL(raw,window.location.href);return (u.protocol==="http:"||u.protocol==="https:")?u.href:""}catch(_){return""}};
+const get=(obj,...names)=>{for(const n of names){if(obj&&obj[n]!==undefined&&obj[n]!==null&&obj[n]!=="")return obj[n]}return""};
+
+function getDemoId(){
+  const fromParam=qp(["demo_id","demo","id"],"");
+  if(fromParam)return fromParam;
+  const parts=window.location.pathname.split("/").filter(Boolean);
+  const last=parts[parts.length-1]||"";
+  if(last && !last.includes(".") && last.toLowerCase()!=="demo")return decodeURIComponent(last);
+  return "";
+}
+
+function bubbleToPageData(record){
+  return {
+    demoId:String(get(record,"demo_id")||""),
+    name:String(get(record,"creator_name")||"Hi there"),
+    channel:String(get(record,"channel_name")||"your channel"),
+    handle:String(get(record,"creator_handle")||get(record,"channel_name")||"@yourchannel"),
+    videoTitle:String(get(record,"video_title")||"one of your recent videos"),
+    lang:String(get(record,"target_language")||"Spanish"),
+    clip:String(get(record,"clip_length")||get(record,"duration")||""),
+    note:String(get(record,"personal_note")||get(record,"note")||""),
+    thumb:safeUrl(get(record,"thumbnail_url","poster_url")),
+    channelUrl:safeUrl(get(record,"channel_url")),
+    signup:safeUrl(get(record,"signup_url"))||"https://app.vocuna.com/signup?intent=trial",
+    learnMore:safeUrl(get(record,"learn_more_url"))||"https://vocuna.com/",
+    status:String(get(record,"status")||""),
+    videos:{
+      vocuna:safeUrl(get(record,"vocuna_video_url")),
+      auto:safeUrl(get(record,"autodub_video_url","auto_video_url")),
+      original:safeUrl(get(record,"original_video_url"))
+    }
+  };
+}
+
+function paramsToPageData(){
+  return {
+    demoId:getDemoId(),
+    name:pick(injected.name||injected.firstName||injected.creatorName,["name","first_name"],"Hi there"),
+    channel:pick(injected.channel||injected.channelName||injected.creator,["channel","creator"],"your channel"),
+    handle:pick(injected.handle||injected.username,["handle","username"],"@yourchannel"),
+    videoTitle:pick(injected.videoTitle||injected.video,["video","video_title","title"],"one of your recent videos"),
+    lang:pick(injected.lang||injected.language||injected.targetLanguage,["lang","language"],"Spanish"),
+    clip:pick(injected.clip||injected.clipLength||injected.duration||injected.durationLabel||injected.durationSeconds,["clip","length","duration","duration_label","duration_seconds"],""),
+    note:pick(injected.personalNote||injected.noteText||injected.note,["note"],""),
+    thumb:safeUrl(pick(injected.poster||injected.posterUrl||injected.thumbnail||injected.thumbnailUrl,["poster","poster_url","thumb","thumbnail","thumbnail_url"],"")),
+    channelUrl:safeUrl(pick(injected.channelUrl||injected.channel_url,["channel_url","channelUrl"],"")),
+    signup:safeUrl(pick(injected.signup||injected.signupUrl,["signup"],"https://app.vocuna.com/signup?intent=trial")),
+    learnMore:safeUrl(pick(injected.learnMore||injected.learnMoreUrl,["learn_more","learnMore"],"https://vocuna.com/")),
+    status:"",
+    videos:{
+      vocuna:safeUrl(pick(injectedVideos.vocuna||injected.vocunaVideoUrl,["vocuna","v"],"")),
+      auto:safeUrl(pick(injectedVideos.auto||injectedVideos.autodub||injected.autoVideoUrl||injected.autodubVideoUrl,["auto","autodub"],"")),
+      original:safeUrl(pick(injectedVideos.original||injected.originalVideoUrl,["original","src"],""))
+    }
+  };
+}
+
+async function fetchDemoRecord(demoId){
+  if(!demoId)return null;
+  const constraints=encodeURIComponent(JSON.stringify([{key:"demo_id",constraint_type:"equals",value:demoId}]));
+  const url=`${API_BASE}?constraints=${constraints}`;
+  debugLog("Fetching", url);
+  setDebugStatus("Fetching Bubble record:\n"+url);
+  const res=await fetch(url,{method:"GET",headers:{"Accept":"application/json"}});
+  if(!res.ok)throw new Error(`Bubble API ${res.status}: ${res.statusText}`);
+  const json=await res.json();
+  debugLog("Bubble response", json);
+  const results=json&&json.response&&Array.isArray(json.response.results)?json.response.results:[];
+  const record=results.slice().sort((a,b)=>{
+    const aTime=Date.parse(get(a,"Modified Date","Created Date"))||0;
+    const bTime=Date.parse(get(b,"Modified Date","Created Date"))||0;
+    return bTime-aTime;
+  })[0]||null;
+  setDebugStatus("Bubble results: "+results.length+"\n"+(record?JSON.stringify(record,null,2).slice(0,900):"No record returned"));
+  return record;
+}
+
+const text=(id,val)=>{const el=document.getElementById(id);if(el)el.textContent=val};
+const formatDuration=(seconds)=>{const n=Number(seconds);if(!Number.isFinite(n)||n<=0)return"";const total=Math.round(n);const m=Math.floor(total/60);const s=total%60;return m>0?`${m}:${String(s).padStart(2,"0")}`:`0:${String(s).padStart(2,"0")}`};
+const normaliseDuration=(value)=>{if(value===undefined||value===null)return"";const raw=String(value).trim();if(!raw)return"";if(/^\d+(\.\d+)?$/.test(raw))return formatDuration(raw);return raw};
+
+const meta={
+  vocuna:{frame:"Vocuna version",title:"Vocuna dub",status:"Your voice dubbed"},
+  auto:{frame:"YouTube Auto-Dub",title:"YouTube Auto-Dub",status:"Automatic dub reference"},
+  original:{frame:"Original",title:"Original clip",status:"Source reference"}
+};
+const video=document.getElementById("demoVideo"),empty=document.getElementById("emptyState"),tabs=Array.from(document.querySelectorAll(".tab"));
+const getAvailableTabs=()=>tabs.filter(tab=>!tab.hidden);
+let plyrPlayer=null;
+function getPlyr(){
+  if(!video || !window.Plyr)return null;
+  if(!plyrPlayer){
+    plyrPlayer=new Plyr(video,{
+      controls:["play-large","play","progress","current-time","mute","volume","settings","fullscreen"],
+      settings:["speed"],
+      speed:{selected:1,options:[0.75,1,1.25,1.5]},
+      ratio:"16:9",
+      clickToPlay:true,
+      keyboard:{focused:true,global:false},
+      fullscreen:{enabled:true,fallback:true,iosNative:true}
+    });
+  }
+  return plyrPlayer;
+}
+let currentData=paramsToPageData();
+let clipWasProvided=false;
+const autoplayRaw=pick(injected.autoplay,["autoplay"],"true").toLowerCase();
+const shouldAutoplay=!(autoplayRaw==="false"||autoplayRaw==="0"||autoplayRaw==="no");
+
+function showEmpty(title,msg){
+  if(!empty)return;
+  const strong=empty.querySelector("strong");
+  const p=empty.querySelector("p");
+  if(strong)strong.textContent=title;
+  if(p)p.textContent=msg;
+  try{const p=getPlyr();p?p.pause():video.pause()}catch(_){}
+  video.removeAttribute("src");
+  try{video.load()}catch(_){}
+  video.classList.add("hidden");
+  empty.classList.remove("hidden");
+}
+
+function updateDetectedDuration(){
+  // Do not auto-detect length from browser metadata. Some muxed/demo files report
+  // incorrect metadata such as 0:01 even when the actual clip is longer.
+  // Use Bubble's clip_length field when you want this shown.
+}
+
+function playSelected(){
+  if(!shouldAutoplay||!video||video.classList.contains("hidden"))return;
+  const start=()=>{
+    try{
+      const p=getPlyr();
+      video.muted=false;
+      const playPromise=p?p.play():video.play();
+      if(playPromise&&typeof playPromise.catch==="function"){
+        playPromise.catch(()=>{video.muted=true;(p?p.play():video.play()).catch(()=>{});});
+      }
+    }catch(_){}
+  };
+  if(video.readyState>=2)start();else video.addEventListener("canplay",start,{once:true});
+}
+
+function setSource(kind,opts={}){
+  if(!meta[kind])return;
+  tabs.forEach(t=>{const a=t.dataset.kind===kind;t.classList.toggle("active",a);t.setAttribute("aria-selected",a?"true":"false");t.setAttribute("tabindex",a?"0":"-1")});
+  text("frameLabel",meta[kind].frame);text("selectedVideoTitle",meta[kind].title);text("videoStatus",meta[kind].status);
+  const src=currentData.videos[kind];
+  if(src){
+    empty.classList.add("hidden");video.classList.remove("hidden");
+    const current=video.currentSrc||video.getAttribute("src")||"";
+    if(current!==src){
+      try{const p=getPlyr();p?p.pause():video.pause()}catch(_){}
+      const p=getPlyr();
+      if(p){
+        p.source={
+          type:"video",
+          title:meta[kind].title,
+          sources:[{src:src,type:"video/mp4"}],
+          poster:currentData.thumb||""
+        };
+      }else{
+        video.src=src;
+        video.load();
+      }
+    }else{updateDetectedDuration()}
+    if(opts.autoplay)setTimeout(playSelected,120);
+  }else{
+    showEmpty("This comparison clip is not ready yet.","Check back shortly, or reply to the email if it still does not load.");
+  }
+}
+
+function setMetaContent(selector,value){
+  const el=document.querySelector(selector);
+  if(el)el.setAttribute("content",value);
+}
+
+function renderComparisonMode(data){
+  // A valid Auto-Dub URL is the feature flag. When it is absent, this becomes
+  // a deliberate first-dub preview rather than an incomplete comparison.
+  const hasAutoDub=Boolean(data.videos.auto);
+  const mode=hasAutoDub?"autodub-comparison":"first-dub";
+  document.body.dataset.comparisonMode=mode;
+
+  const autoProof=document.getElementById("autoProofCard");
+  const autoTab=document.getElementById("autoTab");
+  const heroProof=document.getElementById("heroProof");
+  const comparisonTabs=document.getElementById("comparisonTabs");
+  if(autoProof)autoProof.hidden=!hasAutoDub;
+  if(autoTab)autoTab.hidden=!hasAutoDub;
+  if(heroProof){
+    heroProof.classList.toggle("is-two-up",!hasAutoDub);
+    heroProof.setAttribute("aria-label",hasAutoDub?"What this page compares":"What this private preview includes");
+  }
+  if(comparisonTabs){
+    comparisonTabs.classList.toggle("is-two-up",!hasAutoDub);
+    comparisonTabs.setAttribute("aria-label",hasAutoDub?"Choose comparison source":"Choose preview source");
+  }
+
+  text("originalProofNum",hasAutoDub?"3":"2");
+  text("originalTabNum",hasAutoDub?"3":"2");
+  text("originalTabKicker",hasAutoDub?"Source":"Compare");
+  text("originalProofTitle",hasAutoDub?"Original":"Your original");
+  text("originalTabTitle",hasAutoDub?"Original":"Your original");
+  text("originalTabDescription",hasAutoDub?"The clip as it appears on your channel.":"The source clip from your channel.");
+
+  if(hasAutoDub){
+    text("heroEyebrow","Private dub comparison");
+    text("heroSubtitle","We prepared a short side-by-side from one of your videos. Listen to Vocuna, compare YouTube Auto-Dub, then check the original.");
+    text("guideIntro","Most creators have never had to compare dubs side by side. These are the three things that decide whether a dubbed video feels publish-ready or generic.");
+    text("mainCta","Try Vocuna free");
+    text("bottomCta","Try Vocuna free");
+    text("navCta","Try Vocuna free");
+    text("heroCtaMeta","Includes 10 free dubbing minutes. No subscription. No automatic charge.");
+    text("closerTitle","Hear your next upload in another language.");
+    text("closerText","Pick one real video and one market you'd want to test. The free trial gives you enough minutes to run a real comparison on your own footage.");
+    text("closerMeta","Includes 10 free dubbing minutes. Upgrade only if the result sounds right.");
+  }else{
+    text("heroEyebrow","Private multilingual preview");
+    text("heroSubtitle",`We created a ${data.lang} version from one of your videos in a voice that sounds like you. Listen to Vocuna, then compare it with your original.`);
+    text("guideIntro",`This is your first look at how ${data.channel} could sound in ${data.lang}. Listen for the three details that decide whether a dub feels ready for your audience.`);
+    text("mainCta","Dub your first video free");
+    text("bottomCta","Dub your first video free");
+    text("navCta","Start dubbing free");
+    text("heroCtaMeta","Includes 10 free dubbing minutes. No YouTube Auto-Dub required.");
+    text("closerTitle",`Take your first video into ${data.lang}.`);
+    text("closerText",`Choose one upload and let Vocuna preserve your voice, pacing, and delivery in ${data.lang}. Your free minutes are enough to test it on real footage.`);
+    text("closerMeta","Start with 10 free dubbing minutes. No subscription or automatic charge.");
+  }
+
+  const description=hasAutoDub
+    ?`Compare ${data.channel}'s original clip, YouTube Auto-Dub, and a voice-preserving Vocuna dub.`
+    :`Hear ${data.channel} in ${data.lang} with a private, voice-preserving Vocuna dub preview.`;
+  setMetaContent('meta[name="description"]',description);
+  setMetaContent('meta[property="og:description"]',description);
+  setMetaContent('meta[name="twitter:description"]',description);
+  document.title=hasAutoDub?`Vocuna dub comparison: ${data.channel}`:`Vocuna ${data.lang} dub preview: ${data.channel}`;
+}
+
+function render(data){
+  debugLog("Rendering", data);
+  setDebugStatus("Rendering page data:\n"+JSON.stringify(data,null,2).slice(0,900));
+  currentData=data;
+  clipWasProvided=Boolean(data.clip);
+  data.clip=normaliseDuration(data.clip);
+  const clipWrap=document.getElementById("clipLengthWrap");
+  if(data.clip){text("clipLength",data.clip);clipWrap&&clipWrap.classList.remove("hidden");}
+  else{clipWrap&&clipWrap.classList.add("hidden");}
+  text("greetingName",data.name);text("channelName",data.channel);text("channelNameCard",data.channel);text("creatorHandle",data.handle);text("targetLang",data.lang);text("targetLangHero",data.lang);text("videoTitleText",data.videoTitle);
+  renderComparisonMode(data);
+  const noteEl=document.getElementById("noteTextLine");
+  if(data.note){text("noteTextLine",data.note);noteEl&&noteEl.classList.remove("hidden");}else{noteEl&&noteEl.classList.add("hidden");}
+  text("cardText",`A short comparison using ${data.channel}'s recent content.`);
+  const thumb=document.getElementById("thumbImg");if(thumb&&data.thumb){thumb.src=data.thumb;thumb.classList.remove("hidden")}
+  if(video&&data.thumb){video.poster=data.thumb;if(plyrPlayer)plyrPlayer.poster=data.thumb;}
+  const link=document.getElementById("channelLink");if(link&&data.channelUrl){link.href=data.channelUrl;link.classList.remove("hidden")}
+  ["navCta","mainCta","bottomCta"].forEach(id=>{const el=document.getElementById(id);if(el&&data.signup)el.href=data.signup});
+  ["learnMoreCta","bottomLearnMoreCta"].forEach(id=>{const el=document.getElementById(id);if(el&&data.learnMore)el.href=data.learnMore});
+  tabs.forEach(tab=>{tab.classList.toggle("is-empty",!data.videos[tab.dataset.kind])});
+  setSource(data.videos.vocuna?"vocuna":data.videos.auto?"auto":data.videos.original?"original":"vocuna",{autoplay:true});
+}
+
+if(video){
+  video.addEventListener("loadedmetadata",updateDetectedDuration);
+  video.addEventListener("play",()=>{if(video.muted){video.title="Autoplay starts muted by browser rules. Use the player controls to unmute."}});
+}
+tabs.forEach(tab=>{
+  tab.addEventListener("click",()=>setSource(tab.dataset.kind,{autoplay:true}));
+  tab.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const availableTabs=getAvailableTabs();const currentIndex=availableTabs.indexOf(tab);const dir=e.key==="ArrowRight"?1:-1;const next=availableTabs[(currentIndex+dir+availableTabs.length)%availableTabs.length];if(next){next.focus();setSource(next.dataset.kind,{autoplay:true})}}});
+});
+
+(async function init(){
+  /*
+    Robust demo_id resolver.
+    This intentionally re-reads window.location.search inside init instead of relying
+    only on the earlier params constant, so Cloudflare/deployment quirks are easier
+    to debug.
+  */
+  const rawSearch = window.location.search || "";
+  const liveParams = new URLSearchParams(rawSearch);
+  const pathParts = window.location.pathname.split("/").filter(Boolean);
+  const lastPathPart = pathParts[pathParts.length - 1] || "";
+
+  const demoId =
+    liveParams.get("demo_id") ||
+    liveParams.get("demo") ||
+    liveParams.get("id") ||
+    (
+      lastPathPart &&
+      !lastPathPart.includes(".") &&
+      lastPathPart.toLowerCase() !== "demo"
+        ? decodeURIComponent(lastPathPart)
+        : ""
+    );
+
+  if(DEBUG){
+    setDebugStatus(
+      "Initial URL check:" +
+      "\nlocation.href: " + window.location.href +
+      "\nlocation.search: " + rawSearch +
+      "\nResolved demoId: " + (demoId || "(empty)") +
+      "\nAPI base: " + API_BASE
+    );
+  }
+
+  if(demoId){
+    showEmpty("Loading your comparison…","Fetching this private demo from Vocuna.");
+    try{
+      const record=await fetchDemoRecord(demoId);
+      if(!record){
+        showEmpty("Demo not found.","This link may be private, unpublished, or typed incorrectly.");
+        return;
+      }
+      render(bubbleToPageData(record));
+    }catch(err){
+      console.error("[Vocuna Demo] Fetch/render failed:", err);
+      setDebugStatus(
+        "Fetch/render failed:" +
+        "\n" + (err && err.stack ? err.stack : String(err))
+      );
+      showEmpty("Could not load this demo.","The demo data could not be fetched. Try refreshing, or reply to the email.");
+    }
+  }else{
+    render(paramsToPageData());
+  }
+})();
+})();
+</script>
+
+
+<!-- Crisp Chat -->
+<script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="f37cf534-8fd6-4ece-a86d-7c238f3f65b3";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
+<!-- End Crisp Chat -->
+</body>
+</html>
